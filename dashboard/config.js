@@ -1,0 +1,2 @@
+export const URL = 'https://pzgjbrbmmuldptvgoorq.supabase.co';
+export const KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InB6Z2picmJtbXVsZHB0dmdvb3JxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY4OTc0MjYsImV4cCI6MjExMjQ3MzQyNn0.-P4YvCSlIHO27C_Y5TCYhBMHQNLCrix_fh90bek3lug';
